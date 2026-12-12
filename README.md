@@ -57,25 +57,9 @@ Built with an **infra-first** mindset, so anyone can learn from it and engineers
 
 ## 🧭 Journey at a Glance
 
-```mermaid
-flowchart LR
-    A["☁️ AWS Core<br/>IAM · EC2 · VPC · S3 · RDS"] --> B["🔐 Security<br/>KMS · WAF · CloudTrail"]
-    B --> C["⚙️ IaC<br/>CloudFormation · Terraform"]
-    C --> D["📦 Containers<br/>Docker · ECR · ECS"]
-    D --> E["☸️ Kubernetes<br/>EKS · Helm · Autoscaling"]
-    E --> F["🔁 CI/CD & GitOps<br/>GitHub Actions · ArgoCD"]
-    F --> G["🤖 AIOps<br/>RAG · MCP · AI Agents"]
-    G --> H["🏆 Capstones"]
-
-    style A fill:#232F3E,stroke:#FF9900,color:#fff
-    style B fill:#232F3E,stroke:#FF9900,color:#fff
-    style C fill:#7B42BC,stroke:#fff,color:#fff
-    style D fill:#2496ED,stroke:#fff,color:#fff
-    style E fill:#326CE5,stroke:#fff,color:#fff
-    style F fill:#EF7B4D,stroke:#fff,color:#fff
-    style G fill:#10B981,stroke:#fff,color:#fff
-    style H fill:#FF9900,stroke:#232F3E,color:#232F3E
-```
+<div align="center">
+  <img src="./assets/journey.svg" alt="AWS Cloud Engineering Journey: Cloud Foundations to AIOps" width="100%"/>
+</div>
 
 ---
 
